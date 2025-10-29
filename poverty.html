@@ -1,0 +1,202 @@
+	<!-- File: poverty.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Poverty — Future Frontiers</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      background: radial-gradient(circle at top, #020617 0%, #000000 80%);
+      color: #e0f2fe;
+      font-family: 'Orbitron', sans-serif;
+      overflow-x: hidden;
+    }
+    .glow {
+      text-shadow: 0 0 10px #38bdf8, 0 0 20px #0ea5e9, 0 0 30px #0284c7;
+    }
+    section {
+      position: relative;
+      z-index: 2;
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background: transparent;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+  <canvas id="particles"></canvas>
+
+  <!-- Header -->
+  <header class="flex justify-between items-center px-8 py-6 bg-black/40 backdrop-blur-lg">
+    <h1 class="text-2xl glow tracking-widest">🌐 Future Frontiers</h1>
+    <nav class="space-x-6 text-sm">
+      <a href="index.html" class="hover:text-cyan-400">Home</a>
+      <a href="frontier ai.html" class="hover:text-cyan-400">Frontier AI</a>
+      <a href="Climate Change.html" class="hover:text-cyan-400">Climate</a>
+      <a href="Inequalitt.html" class="hover:text-cyan-400">Inequality</a>
+      <a href="Pollution.html" class="hover:text-cyan-400">Pollution</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="text-center py-24 px-6 fade-in">
+    <h2 class="text-5xl md:text-6xl glow font-bold mb-6">Poverty</h2>
+    <p class="text-lg md:text-xl text-cyan-200 max-w-3xl mx-auto">
+      Poverty is more than a lack of money — it’s a state of deprivation that limits opportunities, access, and dignity for billions worldwide.
+    </p>
+  </section>
+
+  <!-- Overview -->
+  <section class="px-10 py-16 bg-black/40 fade-in">
+    <h3 class="text-3xl glow mb-6 text-center">Overview</h3>
+    <p class="max-w-4xl mx-auto text-cyan-100 leading-relaxed text-justify">
+      Poverty is a complex global issue affecting over 700 million people who live below the international poverty line. It involves a lack of access to basic needs such as food, clean water, education, healthcare, and shelter. The effects of poverty extend beyond financial struggles — it impacts health, limits education, perpetuates inequality, and hinders societal progress.
+    </p>
+  </section>
+
+  <!-- Causes -->
+  <section class="px-10 py-16 fade-in">
+    <h3 class="text-3xl glow mb-8 text-center">Major Causes</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="p-6 bg-black/60 rounded-2xl border border-cyan-800">
+        <h4 class="text-xl mb-4 glow">⚙️ Economic Inequality</h4>
+        <p class="text-sm text-cyan-100">
+          Unequal distribution of wealth and resources leads to large gaps between the rich and poor.
+        </p>
+      </div>
+      <div class="p-6 bg-black/60 rounded-2xl border border-cyan-800">
+        <h4 class="text-xl mb-4 glow">📉 Unemployment</h4>
+        <p class="text-sm text-cyan-100">
+          Limited job opportunities and underemployment keep families trapped in poverty cycles.
+        </p>
+      </div>
+      <div class="p-6 bg-black/60 rounded-2xl border border-cyan-800">
+        <h4 class="text-xl mb-4 glow">🌾 Poor Infrastructure</h4>
+        <p class="text-sm text-cyan-100">
+          Lack of access to clean water, roads, schools, and healthcare facilities restricts growth.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impacts -->
+  <section class="px-10 py-16 bg-black/40 fade-in">
+    <h3 class="text-3xl glow mb-8 text-center">Global Impacts</h3>
+    <ul class="max-w-3xl mx-auto list-disc text-cyan-100 pl-6 space-y-3">
+      <li>Malnutrition and food insecurity</li>
+      <li>Increased child mortality and poor health outcomes</li>
+      <li>Lack of education leading to generational poverty</li>
+      <li>Migration and displacement due to economic pressure</li>
+      <li>Stagnation of national economies and inequality</li>
+    </ul>
+  </section>
+
+  <!-- Solutions -->
+  <section class="px-10 py-16 fade-in">
+    <h3 class="text-3xl glow mb-8 text-center">Solutions & Actions</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+      <div class="p-6 bg-black/60 rounded-2xl border border-cyan-800">
+        <h4 class="text-xl mb-4 glow">🎓 Education Access</h4>
+        <p class="text-sm text-cyan-100">
+          Providing quality education equips people with the skills to lift themselves out of poverty.
+        </p>
+      </div>
+      <div class="p-6 bg-black/60 rounded-2xl border border-cyan-800">
+        <h4 class="text-xl mb-4 glow">💰 Economic Empowerment</h4>
+        <p class="text-sm text-cyan-100">
+          Supporting small businesses and fair wages helps build stable, self-sufficient communities.
+        </p>
+      </div>
+      <div class="p-6 bg-black/60 rounded-2xl border border-cyan-800">
+        <h4 class="text-xl mb-4 glow">🏥 Healthcare Access</h4>
+        <p class="text-sm text-cyan-100">
+          Affordable healthcare reduces vulnerability and increases productivity.
+        </p>
+      </div>
+      <div class="p-6 bg-black/60 rounded-2xl border border-cyan-800">
+        <h4 class="text-xl mb-4 glow">🌍 Global Cooperation</h4>
+        <p class="text-sm text-cyan-100">
+          Partnerships among governments, NGOs, and communities foster sustainable solutions.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="text-center py-16 bg-gradient-to-b from-black to-cyan-900 fade-in">
+    <h3 class="text-2xl glow mb-4">Together, We Can End Poverty</h3>
+    </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-sm bg-black/40">
+    @ 2025 Future Frontiers | Empower. Educate. Elevate.
+  </footer>
+
+  <!-- JS: Particles + Fade-in -->
+  <script>
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    const numParticles = 80;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    for (let i = 0; i < numParticles; i++) {
+      particles.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: Math.random() * 2 + 1,
+        dx: (Math.random() - 0.5) * 0.8,
+        dy: (Math.random() - 0.5) * 0.8,
+      });
+    }
+
+    function drawParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.fillStyle = 'rgba(56, 189, 248, 0.8)';
+      particles.forEach(p => {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+        p.x += p.dx;
+        p.y += p.dy;
+        if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
+        if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
+      });
+      requestAnimationFrame(drawParticles);
+    }
+    drawParticles();
+
+    const faders = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    }, { threshold: 0.2 });
+    faders.forEach(fader => observer.observe(fader));
+  </script>
+</body>
+</html>
